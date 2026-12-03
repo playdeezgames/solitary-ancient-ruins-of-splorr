@@ -1,41 +1,11 @@
-# solitary-ancient-ruins-of-splorr
+# Solitary Ancient Ruins of SPLORR!!
+
 In which you explore the solitary ancient ruins of SPLORR!!
 
-# 20240401
+**Content warning:** the theme is mental health and trauma; the enemies are painful memories.
 
-```
-https://timeslip1974.itch.io/endless-dawn
-https://surt-r.itch.io/dragon-ruins
-https://jagholin.itch.io/voidplane
-https://davelikespasta.itch.io/dcjam-2024
-https://magnusfurcifer.itch.io/gloaminghold
-https://ilyos-games.itch.io/derek-deagle-the-case-of-the-unknowable
-https://forgotten213.itch.io/where-the-sands-whisper-madness
-```
+A first-person crawl through a 7 by 7 maze for Dungeon Crawler Jam 2024. Every room but the first holds a painful memory. Face it on a 5 by 5 board: pick a row, and the memory picks a column. Land clear and you process it; land on a trigger and you lose sanity. Win when no memory can trigger you; lose when your sanity runs out.
 
-# 20240402
+The live code is the Odin / WebAssembly port in `odin/`, `web/` and `tools/` (December 2026, by Claude Code at the author's direction). The original VB.NET and MonoGame game is in git history (commit `ad78b6b`, folder `src/`). See `CLAUDE.md` and `QUIRKS.md`.
 
-```
-https://zackarotto.itch.io/praxis-providence-starsea
-https://steamknight.itch.io/void-protocol
-https://apoly.itch.io/tomb-of-aeon
-https://urbandrei.itch.io/basic-dungeon-crawler
-https://emberger.itch.io/duat
-```
-
-# 20240403
-
-```
-https://mathis111111.itch.io/maze-zinc
-https://imaad-phoplunker.itch.io/the-baleful-dreams
-https://manekinoodle.itch.io/marshall-ryder-and-the-golden-ruins
-https://jd-nation.itch.io/the-endless-adventure-the-cursed-caverns
-https://team-sunforge.itch.io/gizmos-quest
-https://kosinaz.itch.io/bastion-of-entropy
-https://ecastanon.itch.io/dungeon-explorer
-https://bobwizardlad.itch.io/mindcrawl
-```
-
-
-TODO: because of the screen it came up on:
-https://local_minimum.itch.io/the-mass
+Art: Urizen OneBit tilesets by vurmux (CC0), https://vurmux.itch.io/urizen-onebit-tileset. Font: DINOBYTE by mby, CC BY 4.0, https://mby.itch.io/dinobyte.
