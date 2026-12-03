@@ -1,6 +1,6 @@
 # Solitary Ancient Ruins of SPLORR!!, in your browser
 
-*Draft for December 12, 2026 (not for the post: this line). Post type: Major update or launch. Picture: itch's hosted copy of `03-memory.png`. Not yet approved by the user.*
+*Draft for December 12, 2026 (not for the post: this line). Post type: Major update or launch. Picture: itch's hosted copy of `03-memory.png`. Approved by the user December 3, 2026 ("Approve both drafts").*
 
 **Trigger warning:** the theme is mental health and trauma; the enemies are painful memories.
 

@@ -1,4 +1,4 @@
-<!-- Draft for the December 12, 2026 ship (Coxswain 49), not yet approved by the user. Paste from the trigger warning down. -->
+<!-- Approved by the user December 3, 2026 ("Approve both drafts") for the December 12, 2026 ship (Coxswain 49). Paste from the trigger warning down. -->
 # Itch.io page text
 
 Page: https://thegrumpygamedev.itch.io/solitary-ancient-ruins-of-splorr (edit id 2601622)
